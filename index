@@ -1,0 +1,362 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<!-- Primary Meta -->
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Tiny Homes Ontario – Eco‑Friendly Tiny Houses on Wheels</title>
+<meta content="Tiny Homes Ontario designs and builds eco‑friendly, 4‑season tiny homes on wheels. Explore the Cabino model, blueprints &amp; trailers, shells, FAQs, and ways to get started." name="description"/>
+<meta content="Rob White, Tiny Homes Ontario" name="author"/>
+<link href="https://tinyhomesontario.ca/" rel="canonical"/>
+<link rel="icon" type="image/png" sizes="32x32" href="images/tiny_homes_ontario_logo_32x32px.png">
+<!-- Open Graph / Twitter -->
+<meta content="website" property="og:type"/>
+<meta content="Tiny Homes Ontario – Eco‑Friendly Tiny Houses on Wheels" property="og:title"/>
+<meta content="Explore our Cabino tiny home model, upgrade options, shells, and resources for parking, insurance, and off‑grid living in Canada." property="og:description"/>
+<meta content="images/b2.jpg" property="og:image"/>
+<meta content="https://tinyhomesontario.ca/" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;1,400&amp;family=Roboto:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<!-- Styles: clean, modern, accessible -->
+<style>
+    :root {
+      --green: #2e5939;         /* primary */
+      --beige: #f5f1e6;         /* background */
+      --accent: #e6a15d;        /* CTA accent */
+      --text: #333333;          /* body text */
+      --muted: #6b7280;         /* muted text */
+      --card: #ffffff;          /* card bg */
+      --edge: 16px;             /* radius */
+      --shadow: 0 6px 24px rgba(0,0,0,.08);
+    }
+
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0; color: var(--text); background: var(--beige);
+      font-family: Roboto, system-ui, -apple-system, Segoe UI, Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    .site-header { position: sticky; top: 0; z-index: 50; background: #fff; box-shadow: 0 1px 0 rgba(0,0,0,.06);}
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+    .brand img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; }
+    .brand span { font-family: "Noto Serif", serif; font-weight: 600; color: var(--green); letter-spacing: .2px; }
+    .menu { display: flex; gap: 20px; }
+    .menu a { text-decoration: none; color: var(--text); font-weight: 500; }
+    .menu a:hover { color: var(--green); }
+    .cta { background: var(--accent); color: #111; padding: 10px 16px; border-radius: 9999px; text-decoration: none; font-weight: 600; }
+    .cta:hover { filter: brightness(0.95); }
+
+    /* Hero */
+    .hero { padding: clamp(48px, 8vw, 96px) 0 40px; }
+    .hero-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 28px; align-items: center; }
+    .h1 { font-family: "Noto Serif", serif; font-size: clamp(28px, 5vw, 48px); line-height: 1.15; margin: 0 0 12px; color: var(--green); }
+    .lead { color: var(--muted); font-size: clamp(16px, 1.4vw, 18px); margin: 0 0 18px; }
+    .hero-cta { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+    .btn { display: inline-block; padding: 12px 18px; border-radius: 9999px; text-decoration: none; font-weight: 600; }
+    .btn-primary { background: var(--green); color: #fff; }
+    .btn-primary:hover { filter: brightness(1.05); }
+    .btn-outline { border: 2px solid var(--green); color: var(--green); }
+    .btn-outline:hover { background: var(--green); color: #fff; }
+    .hero img { width: 100%; border-radius: var(--edge); box-shadow: var(--shadow); }
+
+    /* Sections */
+    section { padding: clamp(48px, 7vw, 84px) 0; }
+    .section-title { font-family: "Noto Serif", serif; font-size: clamp(22px, 3.6vw, 36px); margin: 0 0 12px; color: var(--green); text-align: center; }
+    .section-sub { color: var(--muted); text-align: center; max-width: 760px; margin: 0 auto 34px; }
+
+    /* Cards grid */
+    .grid { display: grid; gap: 20px; }
+    .grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+    .card { background: var(--card); border-radius: var(--edge); box-shadow: var(--shadow); overflow: hidden; display: flex; flex-direction: column; }
+    .card img { width: 100%; height: 220px; object-fit: cover; }
+    .card-body { padding: 18px; }
+    .card-title { font-weight: 700; margin: 0 0 6px; color: var(--text); }
+    .card-meta { color: var(--muted); font-size: 14px; margin: 0 0 10px; }
+
+    /* Features */
+    .features { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px 28px; max-width: 900px; margin: 24px auto 0; }
+    .feature { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 14px 16px; }
+
+    /* Pricing bar */
+    .pricebar { background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 18px; display: flex; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow); }
+    .pricebar strong { font-size: 20px; color: var(--green); }
+
+    /* FAQ */
+    details { background: #fff; border-radius: 12px; border: 1px solid #e5e7eb; padding: 14px 16px; }
+    details + details { margin-top: 10px; }
+    summary { cursor: pointer; font-weight: 600; }
+
+    /* Footer */
+    footer { background: #0f172a; color: #e5e7eb; padding: 36px 0; }
+    footer a { color: #d1fae5; text-decoration: none; }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .grid.cols-3 { grid-template-columns: 1fr 1fr; }
+      .features { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) { .grid.cols-3 { grid-template-columns: 1fr; } }
+  
+    .highlight-text {
+      background: #ffffff;
+      border-left: 6px solid var(--green);
+      padding: 16px;
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      font-size: 18px;
+      line-height: 1.6;
+      margin: 24px 0;
+    }
+    
+</style>
+<!-- Schema.org -->
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Tiny Homes Ontario",
+    "url": "https://tinyhomesontario.ca/",
+    "logo": "https://tinyhomesontario.ca/images/tiny_homes_ontario_logo_500x500px.png",
+    "email": "rob@tinyhomesontario.ca",
+    "telephone": "+1-647-786-2196",
+    "address": {"@type":"PostalAddress","addressLocality":"Toronto","addressRegion":"ON","addressCountry":"CA"}
+  }
+  </script>
+</head>
+<body>
+<!-- Header / Navigation -->
+<header class="site-header">
+<div aria-label="Main" class="wrap nav" role="navigation">
+<a class="brand" href="#top">
+<img alt="Tiny Homes Ontario logo" loading="lazy" src="images/tiny_homes_ontario_logo_500x500px.png"/>
+<span>Tiny Homes Ontario</span>
+</a>
+<nav aria-label="Primary" class="menu"><a href="#cabino">Cabino</a><a href="#gallery">Gallery</a><a href="#upgrades">Upgrades</a><a href="#faq">FAQ</a><a aria-label="Jump to contact section" class="cta" href="#contact">Contact</a></nav>
+</div>
+</header>
+<!-- Hero -->
+<section class="hero" id="top">
+<div class="wrap hero-grid">
+<div>
+<h1 class="h1">Eco‑friendly tiny homes, built for real Canadian living.</h1>
+<p class="lead">We design and build 4‑season tiny homes on wheels that meet Ontario standards. Explore the Cabino model, upgrade options, design blueprints, and resources for parking, insurance, and off‑grid life.</p>
+<div class="hero-cta">
+<a class="btn btn-outline" href="#gallery">View Gallery</a>
+</div>
+</div>
+<div>
+<img alt="Cabino tiny home exterior" loading="lazy" src="images/b2.jpg"/>
+</div>
+</div>
+
+<div class="highlight-text" style="background:#fff; border-left:6px solid #2e5939; padding:16px; border-radius:12px; box-shadow:0 6px 24px rgba(0,0,0,.08); font-size:18px; line-height:1.6; margin:24px 0;">
+A tiny home can mean greater financial freedom and the opportunity to live more sustainably within a smaller footprint—both environmentally and practically.
+Still, important questions remain: Where can you park a tiny home? What permits or insurance do you need? And what is the true cost of building or buying one?
+This site is here to provide clear answers and reliable resources, growing into a comprehensive guide to tiny living over the coming months.
+</div>
+
+</section>
+<!-- Cabino Feature Section -->
+<section aria-labelledby="cabino-title" id="cabino">
+<div class="wrap">
+<h2 class="section-title" id="cabino-title">The Cabino Tiny Home</h2>
+<p class="section-sub">Year‑round comfort and efficiency for Ontario’s climate — adaptable, durable, and thoughtfully crafted.</p>
+<p class="section-sub"><div class="features"><div class="feature">✅ Dimensions: 8.5′ × 24′ × 13.5′</div><div class="feature">✅ Trailer with two 7,000 lb axles and electric brakes</div><div class="feature">✅ Full spray foam insulation</div><div class="feature">✅ Walls R20 / Roof R30 / Floor R40</div><div class="feature">✅ Metal roof</div><div class="feature">✅ Exterior: Stained v‑joint pine siding</div><div class="feature">✅ Interior: Oiled micro‑v pine siding</div><div class="feature">✅ Lots of windows: 6 awning + 2 fixed + 1 patio door</div><div class="feature">✅ Quartz kitchen counter</div><div class="feature">✅ Ceiling fan</div><div class="feature">✅ High quality 7mm vinyl flooring</div><div class="feature">✅ Standard 30A generator inlet</div><div class="feature">✅ Heating: 2000W convector (living room) + 500W convector (bathroom)</div><div class="feature">✅ 30 gal. water heater</div><div class="feature">✅ Appliances: Retro gas range &amp; electric refrigerator</div><div class="feature">✅ Washer/dryer combo (2‑in‑1)</div><div class="feature">✅ Separett Tiny toilet (no black water)</div><div class="feature">✅ Luxury shower 36″ × 36″ with aluminum walls</div><div class="feature">✅ Aluminum kitchen backsplash</div><div class="feature">✅ Storage under stairs leading to loft</div></div></div>
+</section>
+
+<div class="pricebar" style="margin: 0 0 22px;">
+<strong>Base price: $120,000</strong>
+<a class="btn btn-primary" href="#upgrades">Upgrade Options</a>
+</div>
+
+<section id="gallery"><div class="wrap"><h2 class="section-title">Photo Gallery</h2><p class="section-sub">A closer look at the Cabino: exterior, interior, kitchen, bath, and storage.</p><div class="grid cols-3"><article class="card"><a href="cabino/b9.jpg" rel="noopener" target="_blank"><img alt="Cabino tiny home – b9" loading="lazy" src="cabino/b9.jpg"/></a><div class="card-body"><h3 class="card-title">Kitchen</h3><p class="card-meta">Click to open full size</p></div></article><article class="card"><a href="cabino/b3.jpg" rel="noopener" target="_blank"><img alt="Cabino tiny home – b3" loading="lazy" src="cabino/b3.jpg"/></a><div class="card-body"><h3 class="card-title">Shower</h3><p class="card-meta">Click to open full size</p></div></article><article class="card"><a href="cabino/b4.jpg" rel="noopener" target="_blank"><img alt="Cabino tiny home – b4" loading="lazy" src="cabino/b4.jpg"/></a><div class="card-body"><h3 class="card-title">Bathroom</h3><p class="card-meta">Click to open full size</p></div></article><article class="card"><a href="cabino/b5.jpg" rel="noopener" target="_blank"><img alt="Cabino tiny home – b5" loading="lazy" src="cabino/b5.jpg"/></a><div class="card-body"><h3 class="card-title">Loft</h3><p class="card-meta">Click to open full size</p></div></article><article class="card"><a href="cabino/b7.jpg" rel="noopener" target="_blank"><img alt="Cabino tiny home – b7" loading="lazy" src="cabino/b7.jpg"/></a><div class="card-body"><h3 class="card-title">Main Area</h3><p class="card-meta">Click to open full size</p></div></article><article class="card"><a href="cabino/b8.jpg" rel="noopener" target="_blank"><img alt="Cabino tiny home – b8" loading="lazy" src="cabino/b8.jpg"/></a><div class="card-body"><h3 class="card-title">Living Room</h3><p class="card-meta">Click to open full size</p></div></article><article class="card"><a href="cabino/b10.jpg" rel="noopener" target="_blank"><img alt="Cabino tiny home – b10" loading="lazy" src="cabino/b10.jpg"/></a><div class="card-body"><h3 class="card-title">Front</h3><p class="card-meta">Click to open full size</p></div></article><article class="card"><a href="cabino/b1.jpg" rel="noopener" target="_blank"><img alt="Cabino tiny home – b1" loading="lazy" src="cabino/b1.jpg"/></a><div class="card-body"><h3 class="card-title">Back</h3><p class="card-meta">Click to open full size</p></div></article></div></div></section>
+
+<div class="highlight-text">
+The Cabino Tiny Home is constructed in accordance with Ontario Building Code Standards, with a team of certified carpenters, electricians, plumbers, and tradespeople, all holding red seal certification.
+Rigorous inspections are diligently conducted to meet proper standards, ensuring the Tiny Home's eligibility for insurance coverage and lawful parking.
+</div>
+
+
+
+<!-- Upgardes & Options -->
+<section id="upgrades">
+  <div class="wrap">
+    <h2 class="section-title">Design &amp; Upgrades</h2>
+    <p class="section-sub">Customize every detail of your tiny home — from exterior finishes to appliances, insulation, and utilities.</p>
+
+    <div class="grid cols-3">
+      <article class="card">
+        <img src="images/b2.jpg" alt="Exterior cladding options"/>
+        <div class="card-body">
+          <h3 class="card-title">Exterior Cladding</h3>
+          <p class="card-meta">Durable finishes that match your style</p>
+          <ul style="margin:0; padding-left:18px;">
+            <li><strong>Custom Milled Cedar</strong> — Warm, natural, timeless</li>
+            <li><strong>Metal Cladding</strong> — Modern, durable, low‑maintenance</li>
+            <li><strong>Mixed Materials</strong> — A unique wood + metal combo</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="cabino/b9.jpg" alt="Appliance and interior upgrades"/>
+        <div class="card-body">
+          <h3 class="card-title">Appliances &amp; Interior</h3>
+          <p class="card-meta">Function, efficiency, and style</p>
+          <ul style="margin:0; padding-left:18px;">
+            <li>Energy‑efficient appliance packages</li>
+            <li>Custom cabinetry &amp; countertops</li>
+            <li>Premium fixtures &amp; finishes</li>
+            <li>Optional smart‑home tech</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="cabino/b7.jpg" alt="Insulation and heating options"/>
+        <div class="card-body">
+          <h3 class="card-title">Insulation &amp; Heating</h3>
+          <p class="card-meta">Four‑season comfort for Ontario</p>
+          <ul style="margin:0; padding-left:18px;">
+            <li><strong>Insulation</strong>: Spray foam, mineral/rock wool, upgraded R‑values</li>
+            <li><strong>Heating</strong>: Electric convectors, mini‑split heat pumps</li>
+            <li>Optional wood or propane stove</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+
+    <div class="grid" style="grid-template-columns: 1fr 1fr; gap:20px; margin-top:20px;">
+      <article class="card">
+        <div class="card-body">
+          <h3 class="card-title">Plumbing &amp; Electrical</h3>
+          <p class="card-meta">On‑grid or off‑grid — your choice</p>
+          <ul style="margin:0; padding-left:18px;">
+            <li><strong>Plumbing</strong>: Municipal hookups or off‑grid tanks, pumps &amp; greywater</li>
+            <li><strong>Bath</strong>: Composting or water‑flush toilets, luxury showers, space‑saving sinks</li>
+            <li><strong>Hot Water</strong>: Tank or tankless systems</li>
+            <li><strong>Electrical</strong>: 30A/50A connections, LED lighting,&amp;</li>
+            <li><strong>Solar‑Ready</strong>: Wiring and battery storage options</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-body">
+          <h3 class="card-title">Utility Packages</h3>
+          <p class="card-meta">Clear paths for any lifestyle</p>
+          <ul style="margin:0; padding-left:18px;">
+            <li><strong>Basic (On‑Grid Ready)</strong> — Municipal hookups, 30A, tank water heater, LED lighting</li>
+            <li><strong>Enhanced (Comfort Upgrade)</strong> — Premium fixtures, 50A, tankless hot water, extra outlets &amp;</li>
+            <li><strong>Off‑Grid Ready</strong> — Water storage &amp; pump, composting or Separett Tiny toilet, solar‑ready wiring, smart‑home compatible</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+
+    <div class="highlight-text">
+      Every design starts with a conversation — you choose the features that matter most, and we guide you through options that fit your budget and lifestyle.
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+<div class="wrap">
+<h2 class="section-title">Frequently Asked Questions</h2>
+<p class="section-sub">Answers to the most common questions we receive.</p>
+<details>
+<summary>What does the base price include?</summary>
+<p>The Cabino base includes the structural shell, insulation, windows/doors, finished interior (flooring, walls/ceiling), kitchen and bath fit‑out, mini‑split HVAC, tankless water heater, and standard fixtures. Customizations are priced as options.</p>
+</details>
+<details>
+<summary>Do you build to Ontario standards?</summary>
+<p>Yes. We follow Ontario best practices and use certified trades (carpentry, electrical, plumbing). Professional inspections support insurability and parking requirements.</p>
+</details>
+<details>
+<summary>Can you help with parking and insurance?</summary>
+<p>We share resources and local insights to help you navigate parking, by‑laws, and insurance options. Availability varies by municipality and insurer.</p>
+</details>
+<details>
+<summary>How Payments Works?</summary>
+<p>Our 4-Step Plan to Building Your Tiny Home
+
+1. Consultation & Planning
+We begin with a free consultation to understand your lifestyle, needs, and budget. Once you’re ready to move forward, a 10% deposit secures your spot in our build schedule and covers initial planning and design.
+
+2. Design & Approvals
+Your ideas are transformed into detailed drawings and specifications. At this stage, a 20% design payment is due to finalize layouts, materials, and ensure compliance with Ontario Building Code standards, certification requirements, and insurance eligibility.
+
+3. Construction & Craftsmanship
+Our team of certified tradespeople begins building your tiny home. Progress payments are scheduled during construction to cover materials and labour, with a 40% mid-build payment due once the structure is underway. Every detail is crafted with quality and care.
+
+4. Delivery & Support
+Once your home is complete, it’s delivered and set up at your location. The remaining 30% balance is due upon delivery. We also provide guidance on installation, utilities, and ongoing support so you feel confident in your new home.</p>
+</details>
+</div>
+</section>
+<section id="contact">
+<div class="grid" style="grid-template-columns: 1.2fr 1fr; gap: 24px;">
+<form action="mailto:rob@tinyhomesontario.ca" class="card" enctype="text/plain" method="post">
+<div class="card-body">
+<div style="display:grid; gap:12px;">
+<label>
+<span style="display:block; font-weight:600;">Name</span>
+<input name="name" placeholder="Your name" required="" style="width:100%; padding:12px; border:1px solid #e5e7eb; border-radius:10px;" type="text"/>
+</label>
+<label>
+<span style="display:block; font-weight:600;">Email</span>
+<input name="email" placeholder="you@example.com" required="" style="width:100%; padding:12px; border:1px solid #e5e7eb; border-radius:10px;" type="email"/>
+</label>
+<label>
+<span style="display:block; font-weight:600;">Phone</span>
+<input name="phone" placeholder="(647) 786‑2196" style="width:100%; padding:12px; border:1px solid #e5e7eb; border-radius:10px;" type="tel"/>
+</label>
+<label>
+<span style="display:block; font-weight:600;">Message</span>
+<textarea name="message" placeholder="Tell us about your project…" required="" rows="5" style="width:100%; padding:12px; border:1px solid #e5e7eb; border-radius:10px;"></textarea>
+</label>
+<button class="btn btn-primary" type="submit">Send</button>
+</div>
+</div>
+</form>
+<aside class="card">
+<div class="card-body">
+<h3 class="card-title">Tiny Homes Ontario</h3>
+<p>Toronto, Ontario</p>
+<p><strong>Email:</strong> <a href="mailto:info@tinyhomesontario.ca">info@tinyhomesontario.ca</a><br/>
+<strong>Phone:</strong> <a href="tel:+16477862196">(647) 786‑2196 / call or text</a></p>
+</div>
+</aside>
+</div>
+<!-- Footer -->
+<footer>
+<div class="wrap" style="display:flex; flex-wrap:wrap; gap:24px; align-items:center; justify-content:space-between;">
+<div>
+<strong style="display:block;">Tiny Homes Ontario</strong>
+<span style="color:#a1a1aa;">© <span id="year"></span> All rights reserved.</span>
+</div>
+<nav style="display:flex; gap:16px;">
+<a href="#cabino">Cabino</a>
+<a href="#customization">Upgrades</a>
+<a href="#faq">FAQ</a>
+<a href="#contact">Contact</a>
+</nav>
+</div>
+</footer>
+<script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
